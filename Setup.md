@@ -16,7 +16,7 @@ You can install OnionIngestor in the following ways.
 ### Tor configurations 
 Tor should now be up & running on the 9050. Check if you are running tor:
 
-`sudo service status tor`
+`sudo service tor status `
 
 If it's not running please install tor. Once installed please create a TorController Password.
 
